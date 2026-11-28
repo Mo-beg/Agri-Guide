@@ -9,8 +9,8 @@ A mobile-first, hardware-free precision irrigation and soil-guidance prototype b
 - **Bilingual English & Urdu (`EN / اردو`):** Full right-to-left (`dir="rtl"`) Urdu support and Pakistani cultural design.
 - **No-Login Local History:** Stores the last 5 checks locally on the device.
 
-## Mobile App (APK) & Deployment Link
-- **Android APK Download:** `[PASTE YOUR GOOGLE DRIVE APK LINK HERE]`
+## Deployment Link
+
 
 ## External APIs & Libraries Disclosed (Mandatory)
 - **Open-Meteo API:** Live hourly soil moisture (`3–9cm`, `9–27cm`), soil temperature, precipitation, and 7-day $ET_0$ evapotranspiration forecasts.
